@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vanshmodi958_cyber.twa",
+        "sha256_cert_fingerprints": ["9B:23:E6:4C:F9:22:03:B5:6E:2A:94:36:97:1E:08:B0:0F:B1:76:83:92:9D:6C:E2:D1:4B:AB:13:6D:87:9D:6F"]
+      }
+    }]
